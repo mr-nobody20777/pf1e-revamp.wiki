@@ -160,10 +160,53 @@ When a ranged attack is made next to an enemy that can act, the card notes that 
 
 Not automated: wind and cover (the GM's call). Not yet automated: range changes that depend on something the module can't see (Strong Arm, Ki Range and similar), full attacks with thrown weapons, gunslinger deeds and misfires.
 
+## Bonuses against kinds of creatures
+Many racial traits, traits and feats give a bonus only against certain creatures: the dwarf's +1 on attack rolls against orcs and goblinoids, Defensive Training's +4 dodge bonus to AC against giants, a trait's +1 against evil creatures. PF1 prints these as reminders; PF1e Revamp applies them when the creature they name is involved:
+- **Attack rolls, weapon damage and combat maneuver checks**: against the attack's targets, in the roll window. Without a target, or against a creature that doesn't qualify, the bonus is listed under Not Applied with the reason, and can be ticked.
+- **Several targets**: when only some of them qualify, the roll goes without the bonus and the card shows each qualifying target's own attack total. Its extra damage is added when the card's damage is applied to that creature.
+- **AC and CMD**: against the attacker, in the target's AC on the attack card (seen by the GM and the target's owner). Dodge bonuses aren't added to flat-footed AC.
+- **Skill and ability checks**: against the single target.
+- **Saving throws**: against effects from that kind of creature ("+2 vs fear effects created by outsiders"), when the save is rolled from the effect's card.
+- **Choosing the creatures**: items that say to choose (pf-content's variant Hatred, Defensive Training, Lesser, Vengeful) ask when they're added; the choice can be changed from the item's note.
+- **Not applied automatically**: bonuses with a condition the module can't check (opposed checks, a specific combat maneuver, a critical hit, the terrain). They stay in the roll window to tick.
+
+Creatures are recognized by their type, subtypes and alignment, as described under [Creature types and templates](#creature-types-and-templates). A creature whose type is unknown gets no bonus until it's known.
+
+## Creature types and templates
+Spells that affect only certain creatures, channel energy, immunity to precision damage and similar rules depend on a creature's type and subtypes. PF1e Revamp reads them from the race and the creature's other items, and applies its monster templates as their rules text says:
+- **A template's type replaces the race's.** A half-fiend goblin is an outsider (native), not a humanoid, so *Hold Person* doesn't affect it. A template that gives the augmented subtype keeps the original type only as "augmented humanoid" for effects that name it.
+- **Subtypes follow the template's text.** Templates such as Zombie and Skeleton keep subtypes "except for alignment subtypes and subtypes that indicate kind". PF1e Revamp reads "kind" as species (giant, goblinoid, human, elf, orc and similar) and keeps trait and origin subtypes (elemental, cold, aquatic, native, incorporeal, shapechanger). The template's note lists the subtypes it dropped. To keep one, add it to the template's **Creature Subtypes** on its Details tab.
+- **Two templates that change the type**: a window asks which template sets it. Until one is chosen, the creature's type is unknown and rules that depend on it don't apply. The template's note has a button to choose again.
+- **Monsters with racial Hit Dice and no race** (many of PF1's bestiary monsters) take their type from the racial Hit Dice class.
+- **Subtypes typed by hand** match regardless of capitals, spaces and hyphens; PF1's misspelled "Reptillian" on kobolds and lizardfolk counts as reptilian.
+
+## Auras
+Auras give their effect to the creatures within their radius as a buff named for the aura and its bearer ("Aura of Courage (Seelah)"), added and removed as tokens move, are hidden or leave the scene. The active GM's client keeps them in sync, so a GM must be connected. Only scenes in play count: the active scene, or one a connected user is viewing.
+- **Covered:** Aura of Courage, Resolve and Righteousness (paladin); Aura of Cowardice, Despair and Depravity (antipaladin); Foretell and Aura of Despair (wizard); Aura of Heroism, Aura of Protection (domain power and warpriest blessing) and Aura of Menace (cleric).
+- **Who:** allies or enemies by token disposition (friendly and hostile are enemies of each other; neutral tokens are neither). "Allies" includes the bearer. Paladin and antipaladin auras work only while the bearer is conscious. The enchanter's Aura of Despair is mind-affecting, so mindless creatures, undead, constructs and plants ignore it.
+- **Stacking:** two creatures with the same aura give one buff, from the higher level. Aura of Despair and Aura of Cowardice together give −4 on saves against fear, not −6.
+- **Auras used in rounds per day** start from the feature's Use button (or the button in its note). The window asks how many rounds to spend and, for Foretell, whether to aid allies or hinder enemies. The bearer gets a buff for the aura; turning it off or deleting it ends the aura and gives back the rounds not yet used (the round in progress counts as used). Using the feature again replaces the running aura.
+- **Leaving someone out:** turn off a creature's aura buff; it stays off until the creature leaves the aura. A deleted aura buff comes back while the creature is still inside.
+- **Not yet:** the bearer's own benefits (fear immunity, DR), Foretell's bonus on caster level checks (add it by hand), and auras that force saves or deal damage.
+
+## Fast healing and regeneration
+A creature with fast healing or regeneration heals at the start of each of its turns in combat, once a round (stepping the tracker back and forward doesn't heal it twice). The amount comes from the sheet's Fast Healing and Regeneration fields, items named for them ("Fast Healing 5", "Regeneration 10 (fire)"), and the buffs of Infernal Healing and Celestial Healing. Nonlethal damage heals too if PF1's dual-heal setting is on.
+- **Regeneration** is stopped for the creature's next turn by damage of a type in its entry ("5 (acid, fire)"), when that damage is applied with its type through PF1. Its line says when it can die normally.
+- **A dead creature** doesn't heal. Out of combat, healing over time is left to the GM.
+
+## Damage reduction, resistances and immunities from features
+PF1's class features and templates mostly describe their DR, resistances and immunities in text only. PF1e Revamp gives them to the creature, at its level or Hit Dice, and the feature's note says what it gives right now.
+- **Covered:** barbarian and bloodrager Damage Reduction; the Energy Resistance rage power (while raging); Armor Mastery (in armor or with a shield); monk Diamond Body, Purity of Body and Perfect Self; paladin Divine Health, the immunities and DR of Aura of Courage, Resolve and Righteousness, and Holy Champion; antipaladin Aura of Depravity and Unholy Champion; Venom Immunity and Poison Immunity; sorcerer bloodline resistances, Death's Gift and the 20th-level powers; the Celestial, Fiendish, Entropic, Resolute, Shadow Creature, Half-Celestial, Half-Fiend, Vampire, Lich, Skeleton and Zombie templates.
+- **"Your energy type"** (Draconic and Elemental bloodlines, the Energy Resistance rage power) is asked when the power is added, and can be changed from its note.
+- **Only the best DR counts.** "If a creature has damage reduction from more than one source, the two forms of damage reduction do not stack." DR 5/— and DR 10/magic stop 10 from a mundane sword, not 15; against a +1 sword, DR 5/— is the one that counts.
+- **Death's Gift** gives DR 5/— (10/— at 9th level) against nonlethal damage only; the Apply Damage dialog lists it as "(nonlethal only)".
+- **Charm and compulsion immunity** (Aura of Resolve, Aura of Righteousness) make the spell rows skip charm and compulsion spells; PF1 has no option for them, so they don't show on the sheet.
+- **Silver:** an alchemical silver weapon gets past DR/silver.
+
 ## Energy resistance
 
 - **Resistances never stack.** Against the same energy, only the highest counts: racial fire resistance 5 and fire resistance 10 from a bloodline give **fire resistance 10**.
-- **Damage applied from the card is reduced too.** PF1 only applies resistance through its Apply Damage dialog; PF1e Revamp also reduces damage applied straight from a card's buttons, and tells the target's owner and the GM what was resisted. This is a setting, on by default.
+- **Damage applied from the card is reduced too.** PF1 only applies resistance and damage reduction through its Apply Damage dialog; PF1e Revamp also reduces damage applied straight from a card's buttons (DR with the weapon's material, alignment and enhancement, as the dialog does), and tells the target's owner and the GM what was stopped. This is a setting, on by default.
 - **Halving comes first.** A save for half is applied before resistance (20 fire, halved to 10, against resistance 10 is fully resisted). There's no official ruling; this is the common reading and the more favorable one for the creature.
 - **Precision and nonlethal immunity** stop damage that has another type as well ("piercing, precision"), which PF1 alone doesn't.
 - **Sources:** racial traits, bloodline powers and anything PF1 already tracks. With Nevela's Automation Suite, its Resist Energy and Protection from Energy work alongside.
@@ -175,3 +218,5 @@ Not automated: wind and cover (the GM's call). Not yet automated: range changes 
 ## Miss chances
 
 Miss chances from Blur, Displacement, Blink, Entropic Shield, invisibility and blindness are rolled on attack cards, as are these against ranged attacks only: Air Barrier, Spirit Shield, Wind Ward, Stormlure, Distracting Pattern and Arrow-Collecting armor. See [Spells and Buffs](Spells-and-Buffs#miss-chances).
+
+Some things cancel them: **faerie fire** on the defender removes blur, displacement and invisibility; an attacker's **blindsight** ignores concealment within its range; **Improved Precise Shot** ignores, on ranged attacks, miss chances below total concealment (blur, a plain Concealed condition), but not displacement or invisibility.
