@@ -104,6 +104,72 @@ Bleeding Attack's bleed is tracked with its amount, since PF1's Bleed condition 
 
 Not automated: Ghostslayer, the Assassin's Sight, Briar Bandit, Inspired Sneak Attack, Opportunity Attacker, Strangler, Savage Critical with Vital Strike, Sweeping Dodge, Ironskin, Nine Lives and Survivor.
 
+## Monster attack riders
+A monster's attack whose statblock says "plus grab", "plus trip", "plus poison", "plus paralysis", "plus bleed", "plus attach" or "plus energy drain" (or links the ability) shows those under each attack on its card. The numbers (save DC, duration, bleed amount, negative levels) come from the creature's own entry, or the universal monster rules' default DC (10 + half its racial Hit Dice + its Constitution modifier).
+- **Automatic, on every hit:** paralysis (Fortitude save; lasts the duration in its entry), poison and disease (the first save; apply the rest by hand for now), bleed, attach (the monster is grappled, the target isn't) and energy drain (twice as many negative levels on a confirmed critical; the monster gains 5 temporary hit points per level). They're applied as soon as the module can tell the attack hit (its total against the target's AC, natural 20 and 1, after miss chances), and an **Undo** button takes them back. When the module can't tell, an **Apply** button waits.
+- **The monster's choice:** grab, trip, pull and push are buttons. Each rolls the monster's combat maneuver check against the target's CMD: grab with its +4 bonus (both grappled), or **Hold (−20)** (only the target grappled); trip knocks prone; pull and push give the distance for the GM to move the token. Grab, pull and push only work on creatures the monster's size or smaller, trip up to one size larger. After a successful grab, **Constrict** deals its damage.
+- **Immune:** undead and constructs to paralysis, poison, disease and energy drain, and condition immunities count.
+
+### Burn
+A monster's "plus burn (2d6, DC 15)" deals its fire damage on a melee hit (energy resistance applies) and rolls the target's Reflex save. On a failure the target catches fire for 1d4 rounds: it takes the burn damage at the start of each of its turns, and the message offers a **Reflex save** (a full-round action) or **Drop and roll** (+4, and the creature falls prone). A creature that hits a monster with burn using a natural weapon or unarmed strike takes the same fire damage and save. The fire shows as the Burning condition when a module provides it (Nevela's Automation Suite does).
+
+### Rend
+Once the monster has hit the same target with the attacks its rend names (for example two claws) in the same round, the card that completes them shows a **Rend** button with the extra damage, usable once a round. In combat the hits are counted across the round's cards; outside combat, on one card.
+
+### The grapple on later rounds
+When a grab succeeds, the module remembers the grapple. At the start of each of the monster's turns while both creatures are still grappled, the GM gets a card:
+- **Maintain:** its combat maneuver check (+4 for grab, +5 for later rounds, −20 for a hold). On a success it deals the grab attack's damage and constrict; on a failure the grapple ends.
+- **Rake:** its free claw attacks (from "rake (2 claws +8, 1d4+2)") against the creature it holds.
+- **Swallow whole:** for a hold made with a bite on a creature at least one size smaller. On a success the creature takes bite damage and is inside: it stays grappled, the monster doesn't, and a Swallowed effect shows the interior's AC and the damage needed to cut free. It takes the swallowed damage at the start of each of the monster's turns, until the GM clicks **Cut free or escaped**.
+- **Let go.**
+
+Maintain and Swallow whole are each the monster's check for the round, so the card allows one of them. Pinning, tying up and escaping are handled at the table; removing the grappled condition ends the module's record.
+
+### Blood drain
+At the end of the monster's turn, while it's attached or grappling, its blood drain (for example "1d2 Constitution") is applied to the creature it holds, with an Undo.
+
+## Critical feats
+When an attack threatens a critical hit, the card shows the attacker's critical feats under that attack, one button each. Once the critical is confirmed, the attacker or the GM clicks the one to use, and it's applied to the creature hit (a player's click is carried out by the GM's client).
+- **One per critical hit**, two with Critical Mastery: the other buttons go once the limit is reached.
+- **Applied:** Staggering, Stunning, Sickening, Tiring, Exhausting, Blinding, Deafening, Bleeding (slashing or piercing weapons), Censoring, Crippling and Flaying Critical, and Destroy Identity. The Fortitude save (DC 10 + base attack bonus) is rolled for the target.
+- **Repeated hits:** Staggering, Stunning and Sickening Critical add to the duration; Bleeding Critical's bleed adds up; Flaying Critical's −1 natural armor adds up, never below 0, until the encounter ends.
+- **Immune:** undead and constructs ignore the Fortitude effects, and condition immunities count. A critical hit negated by fortification gets no critical feat.
+- **Resolved by the GM:** Impaling, Dirty Critical Hit, Impact Critical Shot, Dispelling, Accursed, Banishing, Entreating, Blighted and Sin-Sharing Critical are offered so they count toward the limit; the card says to resolve them by hand.
+- PF1's own footnotes for these feats are hidden, so nothing is applied twice.
+
+## Weapon qualities
+A weapon's magic qualities are chosen in the **Magic Qualities** section of its Details tab, or read from its name ("+1 Flaming Burst Longsword", "+1 Undead Bane Longsword") when nothing is chosen there. See [Magic Items](Magic-Items).
+
+- **Flaming, frost, shock, corrosive:** +1d6 fire, cold, electricity or acid on a hit.
+- **Flaming burst, icy burst, shocking burst, corrosive burst:** the base quality, plus 1d10 of the energy on a critical hit (2d10 at ×3, 3d10 at ×4), even while the base quality is off. **Thundering:** 1d8 sonic on a critical hit, by the same steps.
+- **Holy, unholy, axiomatic, anarchic:** +2d6 against creatures of the opposed alignment, and the weapon counts as good, evil, lawful or chaotic against damage reduction.
+- **Bane:** +2 on attack and damage rolls and +2d6 against the designated foe, read from the name or chosen with the qualities.
+- **Keen:** doubles the threat range of a piercing or slashing melee weapon (19–20 becomes 17–20), unless something else already expanded it.
+- **Vicious:** +2d6, and 1d6 to the wielder on each hit: applied when the module can tell the attack hit, with an Undo, otherwise an Apply button.
+- **Merciful:** +1d6, and all of the attack's damage is nonlethal.
+- **Wounding:** 1 bleed on each hit, adding up (two hits bleed 2). Creatures immune to critical hits are immune.
+- **Disruption:** an undead hit makes a DC 14 Will save or is destroyed.
+- **Thundering:** on a confirmed critical hit, a DC 14 Fortitude save or the target is deafened permanently.
+- **Vorpal:** on a natural 20 that's confirmed, the GM gets a message and a **Sever** button on the card. Whether the creature has a head, and whether losing it matters (golems and most undead don't care), is the GM's call.
+- **Brilliant energy:** the target's armor and shield bonuses don't count against the attack, so they're added to the attack roll (against a single target). It can't harm undead or constructs: damage applied to them is 0.
+- **Seeking:** a ranged attack ignores the target's miss chances (concealment, blur, displacement).
+- **Ghost touch:** full damage against incorporeal creatures (see below), and it can strike ethereal creatures.
+- **Speed:** a full attack gets one extra attack at full base attack bonus: PF1's Haste extra attack is ticked, marked *(Speed)*, so *haste* doesn't add a second one.
+- **Furious:** +2 on attack and damage rolls while raging (rage, bloodrage, inspired rage, the *rage* spell). With raging climber, raging swimmer or raging leaper, the weapon's enhancement bonus (+2 more while raging) is added to that skill while the weapon is wielded; for raging leaper, only on checks to jump (tick it).
+- **Defending:** at the start of each of the wielder's turns in combat, a private message offers buttons to move some of the weapon's enhancement bonus to AC (0 up to the bonus). Last turn's choice carries over, so ignore the message unless it changes. The AC bonus is a buff until the next turn, and the weapon's attacks lose the same amount meanwhile.
+
+Wounding, disruption and thundering are applied as soon as the module can tell the attack hit, with an Undo, or by an **Apply** button when it can't, like monster attack riders. Each quality's damage is a row in the roll window: untick it while a quality is turned off, or to suppress merciful. Holy, bane and the others that depend on the target apply when every target qualifies, otherwise the row says why and can be ticked by hand. Extra dice are never multiplied on a critical hit and apply to each arrow of Manyshot. If the weapon's action already has the die typed into its damage, the module doesn't add it again.
+
+Not automated yet: qualities on ammunition, and bane's +2 against damage reduction.
+
+## Incorporeal creatures
+PF1 marks incorporeal creatures with its Incorporeal condition (added on its own for the incorporeal subtype) but applies full damage to them. When damage from a card is applied to one, PF1e Revamp applies the rule and whispers why:
+- **Nonmagical attacks:** no damage ("immune to all nonmagical attack forms").
+- **Half damage** (minimum 1) from a corporeal creature's magic weapons (an enhancement bonus, or natural attacks of a creature with DR/magic), spells, and supernatural or spell-like abilities. Holy water affects incorporeal undead, at half.
+- **Full damage** from ghost touch weapons, force effects such as *magic missile*, channel energy, and other incorporeal creatures.
+
+Damage typed in by hand, bleed and burn are applied as they are, since their source isn't known.
+
 ## Fortification
 
 Fortification can negate a critical hit or sneak attack ("damage is instead rolled normally"). When an attack is a critical threat or a sneak attack against a target with fortification, the chance is rolled once for that attack, before its damage, and shown on the card for everyone. On a negation, the critical damage and sneak attack dice are dropped, so PF1's damage buttons apply the right amount.
