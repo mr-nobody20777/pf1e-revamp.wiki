@@ -106,7 +106,7 @@ Not automated: Ghostslayer, the Assassin's Sight, Briar Bandit, Inspired Sneak A
 
 ## Monster attack riders
 A monster's attack whose statblock says "plus grab", "plus trip", "plus poison", "plus paralysis", "plus bleed", "plus attach" or "plus energy drain" (or links the ability) shows those under each attack on its card. The numbers (save DC, duration, bleed amount, negative levels) come from the creature's own entry, or the universal monster rules' default DC (10 + half its racial Hit Dice + its Constitution modifier).
-- **Automatic, on every hit:** paralysis (Fortitude save; lasts the duration in its entry), poison and disease (the first save; apply the rest by hand for now), bleed, attach (the monster is grappled, the target isn't) and energy drain (twice as many negative levels on a confirmed critical; the monster gains 5 temporary hit points per level). They're applied as soon as the module can tell the attack hit (its total against the target's AC, natural 20 and 1, after miss chances), and an **Undo** button takes them back. When the module can't tell, an **Apply** button waits.
+- **Automatic, on every hit:** paralysis (Fortitude save; lasts the duration in its entry), poison and disease (contracted and tracked: see *Poison, disease and curses* below), bleed, attach (the monster is grappled, the target isn't) and energy drain (twice as many negative levels on a confirmed critical; the monster gains 5 temporary hit points per level). They're applied as soon as the module can tell the attack hit (its total against the target's AC, natural 20 and 1, after miss chances), and an **Undo** button takes them back. When the module can't tell, an **Apply** button waits.
 - **The monster's choice:** grab, trip, pull and push are buttons. Each rolls the monster's combat maneuver check against the target's CMD: grab with its +4 bonus (both grappled), or **Hold (−20)** (only the target grappled); trip knocks prone; pull and push give the distance for the GM to move the token. Grab, pull and push only work on creatures the monster's size or smaller, trip up to one size larger. After a successful grab, **Constrict** deals its damage.
 - **Immune:** undead and constructs to paralysis, poison, disease and energy drain, and condition immunities count.
 
@@ -161,6 +161,20 @@ A weapon's magic qualities are chosen in the **Magic Qualities** section of its 
 Wounding, disruption and thundering are applied as soon as the module can tell the attack hit, with an Undo, or by an **Apply** button when it can't, like monster attack riders. Each quality's damage is a row in the roll window: untick it while a quality is turned off, or to suppress merciful. Holy, bane and the others that depend on the target apply when every target qualifies, otherwise the row says why and can be ticked by hand. Extra dice are never multiplied on a critical hit and apply to each arrow of Manyshot. If the weapon's action already has the die typed into its damage, the module doesn't add it again.
 
 Not automated yet: qualities on ammunition, and bane's +2 against damage reduction.
+
+## Poison, disease and curses
+A poison, disease or curse a creature contracts becomes a buff on it (*Poison: Viper Poison*) that keeps its schedule, so nothing has to be counted by hand:
+- **Contracting:** a monster's "plus poison" or "plus disease", or the **Expose targets** button on the card of any poison, disease or ability that describes one (Blue Whinnis, Filth Fever, a creature's Poison ability). The first save is rolled; on a success nothing happens. Undead and constructs are immune to poison and disease.
+- **Onset:** nothing happens until it has passed. Without an onset, the failed first save applies the effect at once and counts as the first of its saves.
+- **Saves on schedule:** "/round" afflictions in combat at the start of the creature's turn, once a round; longer ones (minutes, hours, days) when game time passes their due time. A player's character gets a private card with a button to roll the save; creatures no player owns roll on their own. Outside combat, a "/round" poison offers **Resolve all**.
+- **Effects:** ability damage and drain, conditions (with their duration, or kept while the affliction lasts), and hit point or nonlethal damage are applied automatically, each with an **Undo**; the initial effect on the first failed save and the secondary effect after. Anything else in the effect is shown to apply by hand.
+- **Ending:** after the cure's number of saves in a row (the damage already taken stays), or when a limited frequency runs out. "Magic only" afflictions never end from saves; delete the buff when a spell cures it.
+- **Another dose** of an active poison raises its DC by 2 and adds half its duration; one save at the higher DC.
+- **Save bonuses** against poison, disease and curses (a dwarf's +2 vs poison) count on all of these saves.
+- **Poisoned weapons:** a poison's card has **Apply to a weapon…** (a 5% chance of poisoning yourself, none with Poison Use; injury and contact poisons only). The next hit delivers the dose; a natural 1 exposes the wielder. The weapon shows "Poisoned" with a **Wipe off** button.
+- **Cures:** *Neutralize Poison*, *Remove Disease* and *Remove Curse* roll a caster level check against each affliction of their kind and end the ones they beat. *Delay Poison* holds poisons off until it ends; *Pernicious Poison* gives −4 on saves against poison and on cures, and 2 more saves.
+- **Treat (Heal)…** on the affliction's buff: the chosen healer's Heal check is rolled with every save (+4 on the save when it beats the DC), until **Stop treating**.
+- **Resting** doesn't heal the damage an affliction dealt while it lasts.
 
 ## Incorporeal creatures
 PF1 marks incorporeal creatures with its Incorporeal condition (added on its own for the incorporeal subtype) but applies full damage to them. When damage from a card is applied to one, PF1e Revamp applies the rule and whispers why:
@@ -237,6 +251,9 @@ Many racial traits, traits and feats give a bonus only against certain creatures
 - **Not applied automatically**: bonuses with a condition the module can't check (opposed checks, a specific combat maneuver, a critical hit, the terrain). They stay in the roll window to tick.
 
 Creatures are recognized by their type, subtypes and alignment, as described under [Creature types and templates](#creature-types-and-templates). A creature whose type is unknown gets no bonus until it's known.
+
+## Situational bonuses
+Bonuses that depend on a situation ("+1 on attack rolls when flanking", "+2 on attacks and damage when at negative hit points") are applied in the roll window when the situation holds: the attack window's Flanking and Charge boxes, raging, the character's hit points, allies around the token, the target's condition. Ones the module can't check (attacks of opportunity, a specific combat maneuver, "to jump after a running start") are listed under Not Applied, with the condition, to tick. Features the module already applies on their own aren't listed twice.
 
 ## Creature types and templates
 Spells that affect only certain creatures, channel energy, immunity to precision damage and similar rules depend on a creature's type and subtypes. PF1e Revamp reads them from the race and the creature's other items, and applies its monster templates as their rules text says:

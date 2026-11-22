@@ -1,6 +1,8 @@
 # Spells and Buffs
 
 - [Spells on their targets](#spells-on-their-targets)
+- [Damage on later rounds](#damage-on-later-rounds)
+- [Saves against abilities](#saves-against-abilities)
 - [Miss chances](#miss-chances)
 - [Alignment wards](#alignment-wards)
 - [One-roll buffs](#one-roll-buffs)
@@ -11,6 +13,8 @@
 PF1e Revamp recognizes spell buffs from PF1 and **Pathfinder 1e Content** by name, so there is nothing special to use: put the buff on a character as usual and it does what the spell says.
 
 ---
+
+**Also see:** [Lasting Areas](Lasting-Areas) for clouds, walls and other areas that stay on the map; [Summons and Shapes](Summons-and-Shapes) for summoning, spell-created attackers and polymorph; [Metamagic](Metamagic) for metamagic feats and rods.
 
 ## Spells on their targets
 
@@ -30,6 +34,15 @@ PF1 rolls a spell's attack and damage and adds a save button, but it doesn't say
 - **Fear stacks**: a shaken creature made shaken again becomes frightened, and a frightened creature made shaken or frightened becomes panicked.
 - **A row for a hidden token** is shown to the GM only.
 - **Scrolls, wands and potions** of a spell work the same way.
+
+**Which spells**
+
+Every spell in PF1's compendium, from the *Core Rulebook* to the campaign setting books (about 2,900), has been reviewed against its rules text. Each falls into one of three kinds:
+- **Automated:** a failed save (or a willing target) gets the spell's conditions, penalties, bonuses, ability damage or damage, with their durations. The table below lists the core examples.
+- **Tracked:** where the effect is for the table to judge (*Calm Emotions*, *Charm Person*, *Detect Thoughts*'s target), the spell's buff is put on the creature for its duration, with a one-line reminder of what it does.
+- **No rows:** spells that affect no creature (objects, information, travel, *Mending*, *Prestidigitation*) keep PF1's card as it is.
+
+Spells that offer a choice ask the caster when cast: *Bestow Curse*'s curse, *Blindness/Deafness*, *Human Potential*'s ability score.
 
 **Spells with automated effects**
 
@@ -54,6 +67,65 @@ PF1 rolls a spell's attack and damage and adds a save button, but it doesn't say
 | Resistance, Virtue, Shield of Faith, Mage Armor, Enlarge Person, Reduce Person, Magic Fang, Magic Weapon, Bless Weapon, Jump, Sanctuary, Remove Fear, Protection from Chaos/Evil/Good/Law, Faerie Fire and about 30 more | The spell's buff on each creature affected |
 | Charm Person, Charm Animal, Calm Animals, Command, Hideous Laughter, Lock Gaze, Paranoia and similar | A buff named after the spell marks the creature for the duration, with a reminder of what it does |
 | Stabilize, Bleed | Stabilized, or bleeding again (a living creature below 0 hit points) |
+| Brand | 1 point of damage on a failed Fortitude save, and a buff marking the rune |
+| Haunted Fey Aspect | A buff on the caster with a reminder of its DR 1/cold iron against one chosen opponent; it ends as soon as the caster takes damage |
+| Light | The target's token sheds light (normal light 20 feet, dim light to 40 feet); with nothing targeted, the caster's token. Casting it again ends the caster's earlier *Light*, and the token's own light comes back when the spell ends |
+| Disguise Self | +10 on Disguise for the caster |
+| Resist Energy | The caster chooses the energy when the card is posted; each subject resists it 10 (20 at caster level 7, 30 at 11). The buff has a button to change the energy |
+| Death Knell | A living creature at −1 hit points or fewer dies on a failed save; the caster gets +2 Strength, +1 caster level and 1d8 temporary hit points for 10 minutes per Hit Die of the creature (the temporary hit points left go when it ends) |
+| Shillelagh | On the caster's own nonmagical club or quarterstaff: +1 enhancement and damage as if two sizes larger |
+| Lead Blades | Every melee weapon deals damage as if one size larger (with Shillelagh, the larger increase applies) |
+| Shocking Grasp | +3 on its attack against a foe in metal armor; listed in the roll window to tick for a metal weapon or a creature made of metal |
+| Produce Flame | An attack for the caster while it lasts: melee touch, or thrown 120 feet as a ranged touch, 1d6 + caster level (max +5) fire. Each attack takes 1 minute off the spell |
+| Crafter's Curse, Forced Quiet | −5 on Craft; +4 on Stealth (with a reminder of the rest) |
+| Snapdragon Fireworks | Dazzled 1 round on a failed Reflex save |
+| Wrath, Invigorate, Remove Sickness, Hex Ward, Tactical Acumen, Moment of Greatness, Stone Fist, Litany of Sloth, Fumbletongue and about 35 more | A buff on each subject for the duration, with a reminder of what it does |
+| Animate Rope | Ranged touch attack, then a Reflex save (missing from PF1's data); entangled on a failure |
+| Bull's Strength, Bear's Endurance, Cat's Grace, Eagle's Splendor, Fox's Cunning, Owl's Wisdom, Haste, Heroism, Invisibility, Barkskin, Blur, Darkvision, See Invisibility, Protection From Arrows and more | PF1's or Pathfinder 1e Content's buff on each creature affected |
+| Aid, False Life | The buff, and temporary hit points (1d8 or 1d10 + caster level, max +10) that go when it ends |
+| Hold Person, Hold Animal | Paralyzed for the duration; a new save each turn (a full-round action) ends it |
+| Glitterdust | Blinded, with a new save at the end of each turn; −40 on Stealth even on a save |
+| Castigate | Cowering, with a new save each turn; shaken 1 round on a save |
+| Slow, Rage | PF1's Slow buff plus staggered; Rage's own +2 Strength and Constitution, +1 Will, −2 AC |
+| Scare, Sound Burst, Ghoul Touch, Cacophonous Call, Pain Strike, Pox Pustules, Piercing Shriek, Frigid Touch, Distressing Tone, Severed Fate, Dust of Twilight | Frightened, stunned, paralyzed, nauseated, sickened, staggered, shaken or fatigued, as the spell says |
+| Hypnotic Pattern, Animal Trance | Fascinated, from a pool of Hit Dice (2d4 + caster level, max 10; or 2d6 animals of Intelligence 1–2) |
+| Touch of Idiocy | One 1d6 roll as the penalty to Intelligence, Wisdom and Charisma |
+| Blindness/Deafness, Bestow Curse, Disfiguring Touch | The caster picks the effect when the card is posted |
+| Flame Blade | A melee touch attack while it lasts, 1d8 + 1 per two caster levels (max +10) fire |
+| Fly, Blink, Displacement, Stoneskin, Good Hope, Crushing Despair, Greater Invisibility, Greater Magic Fang, Magic Vestment, Mass Enlarge/Reduce Person, Magic Circle against Chaos/Evil/Good/Law and more | The spell's buff on each creature affected |
+| Prayer | +1 luck on attacks, weapon damage, saves and skills for the caster's side; −1 for foes |
+| Fear, Deep Slumber, Mass Daze, Confusion, Ray of Exhaustion, Halt Undead, Thundering Drums, Obsidian Flow, Spit Venom | Panicked (shaken 1 round on a save), asleep (10 HD), dazed, confused, exhausted (fatigued on a save), paralyzed, prone, entangled, blinded |
+| Overwhelming Grief | Cowering, with a new save each round |
+| Retribution, Ward the Faithful | −4 on attacks, skill and ability checks; +2 deflection and resistance (+3 at caster level 12, +4 at 18) |
+| Fungal Infestation, Greater False Life | 1d3 Charisma damage; 2d10 + caster level (max +20) temporary hit points |
+| Strong Jaw | Natural attacks deal damage as if two sizes larger |
+| Mass ability spells, Communal Stoneskin, Death Ward, True Seeing, Greater Darkvision, Spell Immunity, Divine Power, Oath of Peace, Aspect of the Wolf, Dispel Chaos/Evil/Good/Law | The spell's buff on each creature affected |
+| Hold Monster, Overwhelming Presence, Litany of Madness, Greater Command | Paralyzed, helpless and prone, confused, or obeying, with a new save each turn (Litany of Madness: no save when cast) |
+| Rainbow Pattern, Shout, Rebuke, Litany of Thunder, Malfunction, Aura of Doom, Mass Pain Strike | Fascinated (24 HD), deafened 2d6 rounds, staggered, deafened and confused, confused, shaken, sickened |
+| Calcific Touch, Major Curse, Restoration | 1d4 Dexterity damage and staggered; the caster's choice of curse; as Lesser Restoration |
+| Greater Heroism, Spell Resistance, Communal Spell Immunity, Mass Invisibility, Mind Fog, Righteous Might, Mislead, Greater Age Resistance | The spell's buff on each creature affected |
+| Waves of Fatigue, Stunning Finale, Ki Shout, Icy Prison, Tar Pool, Deafening Song Bolt, Mass Cacophonous Call, Mass Castigate | Fatigued, stunned (staggered on a save), helpless (entangled on a save), entangled, deafened, nauseated, cowering |
+| Cleanse | Ends blinded, confused, dazzled, deafened, exhausted, fatigued, nauseated and sickened on the caster |
+| Mass Hold Person, Eyebite, Circle of Death, Undeath to Death, Waves of Exhaustion, Insanity, Flesh to Stone, Greater Shout, Waves of Ecstasy, Prediction of Failure | Paralyzed (new save each turn); effects by Hit Dice; slain or destroyed from a pool of Hit Dice; exhausted; confused; petrified; stunned and deafened; stunned then staggered; shaken and sickened |
+| Irresistible Dance, Transformation, Dance of a Thousand Cuts | −4 AC and −10 Reflex; +4 Strength, Dexterity and Constitution; haste |
+| Holy Aura, Unholy Aura, Cloak of Chaos, Shield of Law, Communal Mind Blank, Greater Spell Immunity, Mass Fly, Mind Blank | The spell's buff on each creature affected |
+| Power Word Stun, Power Word Blind | By the target's current hit points; unaffected above 150 (Stun) or 200 (Blind) |
+| Scintillating Pattern, Sunburst | A pool of caster level Hit Dice, unconscious, stunned or confused by Hit Dice; blinded |
+| Heal, Mass Heal | End the listed conditions, all ability damage, diseases and poisons on a living creature; harm undead |
+| Enervation, Energy Drain | 1d4 or 2d4 negative levels on a hit (undead: 5 temporary hit points per level) |
+| Restoration, Greater Restoration | Negative levels removed (Greater: all ability damage too) |
+| Contagion, Greater Contagion, Epidemic, Plague Storm, Poison | The caster's chosen disease (or the spell's own poison), contracted at once on a failed save and tracked like any affliction |
+| Lesser Restoration | Ends fatigue and improves exhausted to fatigued; heals 1d4 damage to one ability score or ends a spell's penalty to one. With more than one option, the caster picks on a card |
+| Endure Elements, Feather Fall, Hide from Animals, Hide from Undead, Undetectable Alignment, Comprehend Languages, Speak with Animals, Pass Without Trace | A buff on each subject for the duration, with a reminder of what it does |
+
+**Alignment spells.** *Spear of Purity*, *Dread Bolt*, *Arrow of Law*, *Shard of Chaos*, *Holy Smite*, *Unholy Blight*, *Order's Wrath*, *Chaos Hammer*, *Holy Word*, *Blasphemy*, *Dictum*, *Word of Chaos* and *Holy Whisper* work by each creature's alignment (PF1's alignment field; a creature without one counts as neutral):
+- Creatures of the spell's alignment are unaffected (*Holy Smite* doesn't harm good creatures).
+- Its foes take the full damage, or half on a save, and its effect on a failed save (for a bolt, outsiders only). Outsiders of that alignment take 1d6 per caster level (max 10d6) instead of 1d8 per two levels (max 5d8).
+- Creatures neither the one nor the other take half damage; a burst's save halves it again.
+- The words stack their effects by Hit Dice below the caster level (equal, 1, 5 and 10 or more below), with one save for all of them. More Hit Dice than the caster level: unaffected. Banishing extraplanar creatures stays with the GM (a reminder on their row).
+- The module rolls the damage once for the casting; each row shows what that creature takes, with an **Apply** button (then **Undo**). The GM sees it on every row, plus **Apply all** for the whole card; a player sees it on the rows of their own creatures.
+
+**Utility spells** (the detect spells, *Alarm*, *Identify*, *Silent Image*, *Ventriloquism*, *Magic Mouth*, the summons and others) post PF1's card without rows, like the **utility cantrips** (*Detect Magic*, *Read Magic*, *Mending*, *Prestidigitation*, *Mage Hand*, *Message*, *Ghost Sound*, *Dancing Lights*, *Create Water* and others with nothing to apply to a creature) post PF1's card without rows.
 
 **Save modifiers.** Hypnotism's +2 in combat (−2 for a lone creature out of combat) and Hideous Laughter's +4 for a creature of a different type from the caster appear as ticked entries in the save window.
 
@@ -69,6 +141,10 @@ PF1 rolls a spell's attack and damage and adds a save button, but it doesn't say
 Not automated: Entangle's saves while a creature stays in the area, Grease's Acrobatics checks, Command's chosen command and splitting Magic Missiles between targets (the row reminds the GM).
 
 With **Nevela's Automation Suite**, a spell buff that Nevela applies itself is left to Nevela, and the row says so. PF1e Revamp applies the buffs Nevela doesn't have. See [Compatibility](Compatibility).
+
+## Damage on later rounds
+
+*Acid Arrow*, *Corrosive Consumption*, *Caustic Eruption*, *Heat Metal* and *Chill Metal* put a buff named after the spell on the creature they affect. At the start of the caster's turn in combat, the creature takes that round's damage (typed: resistances and damage reduction apply), and a card shows it with an Undo for the GM. *Corrosive Consumption*'s card has a **Scrape it off** button (a full-round action): the next round deals half and the acid ends. *Heat Metal* and *Chill Metal* deal only their 1- or 2-point minimum to a creature not wearing metal armor or wielding a metal weapon or shield. Outside combat nothing ticks; delete the buff to end it early (neutralized acid, *Dispel Magic*).
 
 ## Saves against abilities
 Abilities that aren't spells but have a saving throw (class abilities and hexes, monster and template abilities, racial traits, alchemical items and technology) get the same rows when used with targets: each creature rolls its save from its row, and a failed save applies what the ability's text describes.
